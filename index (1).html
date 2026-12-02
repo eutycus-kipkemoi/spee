@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eutycus Kipkemoi | Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EEF3F8; --ink:#14213D; --sun:#FFC83D; --leaf:#0B6B3A; --mute:#55627A; --card:#fff;
+  --display:'Bricolage Grotesque','Segoe UI',Arial,sans-serif;
+  --body:'IBM Plex Sans','Segoe UI',Arial,sans-serif;
+  --mono:'IBM Plex Mono',Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 1.2rem var(--display);text-decoration:none}
+.logo span{background:var(--sun);padding:0 6px;border-radius:4px}
+nav ul{display:flex;gap:20px;list-style:none;padding:0}
+nav a{text-decoration:none;font-weight:500}
+nav ul a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--sun)}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:40px 0 70px}
+h1{font:800 clamp(2.6rem,7vw,4.6rem)/.98 var(--display);letter-spacing:-.03em}
+.hero p.lead{margin:22px 0 28px;max-width:46ch;color:var(--mute)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:#fff}
+.btn.main:hover{background:var(--leaf);border-color:var(--leaf)}
+.btn.alt:hover{background:var(--sun)}
+.lab{background:var(--ink);border-radius:16px;box-shadow:8px 8px 0 var(--sun);overflow:hidden}
+.lab header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;color:#cfd8ea;font:.8rem var(--mono)}
+.dots i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#44527a;margin-right:6px}
+.lab textarea{width:100%;height:150px;border:0;resize:none;background:#0d1730;color:#ffe9a8;font:.85rem/1.5 var(--mono);padding:14px 16px}
+.lab iframe{width:100%;height:150px;border:0;background:#fff;display:block}
+.swatches{display:flex;gap:8px;align-items:center;padding:10px 16px;color:#cfd8ea;font-size:.85rem}
+.swatches button{width:26px;height:26px;border-radius:50%;border:2px solid #fff;cursor:pointer}
+section{padding:60px 0;border-top:2px solid var(--ink)}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--display);letter-spacing:-.02em;margin-bottom:10px}
+.sub{color:var(--mute);max-width:56ch;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:2px solid var(--ink);border-radius:14px;padding:22px}
+.card:nth-child(2){border-radius:36px 14px 36px 14px}
+.card h3{font:800 1.25rem var(--display);margin-bottom:6px}
+.card p{color:var(--mute);font-size:.98rem}
+.tag{display:inline-block;margin-top:14px;font:.75rem var(--mono);background:var(--sun);padding:3px 9px;border-radius:6px}
+.tag.done{background:#cfeedd}
+.stack{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.stack span{border:2px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:500;background:#fff}
+.stack span.soon{border-style:dashed;background:transparent;color:var(--mute)}
+.contact{background:var(--ink);color:#fff;border-radius:22px;padding:40px 28px;margin:20px 0 60px}
+.contact h2{color:var(--sun)}
+.contact p{color:#cfd8ea;margin-bottom:22px}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.main{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+footer{padding:0 0 40px;color:var(--mute);font-size:.9rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr}nav ul{gap:14px;font-size:.95rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="logo" href="#top"><span>EK</span> Eutycus</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>I build websites for people who need to be found.</h1>
+        <p class="lead">I'm Eutycus Kipkemoi, a self-taught web developer. I make fast, clean websites for shops, schools, churches and small businesses that look good on any phone.</p>
+        <div class="btns">
+          <a class="btn main" href="#contact">Get a website</a>
+          <a class="btn alt" href="#work">See my work</a>
+        </div>
+      </div>
+
+      <div class="lab" aria-label="Live code playground">
+        <header><span class="dots"><i></i><i></i><i></i></span><span>Try it: edit the code</span></header>
+        <textarea id="code" spellcheck="false" aria-label="HTML code">&lt;h2&gt;Karibu, welcome!&lt;/h2&gt;
+&lt;p&gt;Change this text and watch
+the page update.&lt;/p&gt;</textarea>
+        <div class="swatches">Page color:
+          <button style="background:#fff" data-c="#ffffff" aria-label="White"></button>
+          <button style="background:#FFC83D" data-c="#FFC83D" aria-label="Yellow"></button>
+          <button style="background:#bfe9cf" data-c="#bfe9cf" aria-label="Green"></button>
+          <button style="background:#ffd0d0" data-c="#ffd0d0" aria-label="Pink"></button>
+        </div>
+        <iframe id="out" title="Live preview"></iframe>
+      </div>
+    </div>
+  </main>
+
+  <section id="work">
+    <h2>Work</h2>
+    <p class="sub">Every project here is built by hand and saved on GitHub. New ones are added as I finish them.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>About Me page</h3>
+        <p>My first page: HTML structure with CSS styling, built to learn the basics properly.</p>
+        <span class="tag done">HTML + CSS</span>
+      </div>
+      <div class="card">
+        <h3>Banking dashboard</h3>
+        <p>Accounts, transactions and a balance chart drawn on a canvas using JavaScript.</p>
+        <span class="tag">In progress</span>
+      </div>
+      <div class="card">
+        <h3>Business website</h3>
+        <p>A one-page site for a local business, with services, hours, map and a WhatsApp button.</p>
+        <span class="tag">Next</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>What I can do for you</h2>
+    <p class="sub">Simple pricing, clear timelines, and a site you can open on any phone.</p>
+    <div class="grid">
+      <div class="card"><h3>One-page website</h3><p>Your name, what you offer, photos and how to reach you, all on one clean page.</p></div>
+      <div class="card"><h3>Survey setup</h3><p>Questionnaires built in Qualtrics, with response collection and simple charts for your report.</p></div>
+      <div class="card"><h3>Project help</h3><p>Formatting, appendices and data tables for school or college projects.</p></div>
+    </div>
+    <h2 style="margin-top:44px;font-size:1.5rem">Tools I use</h2>
+    <div class="stack">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub</span><span>VS Code</span><span>Qualtrics</span>
+      <span class="soon">Python (learning)</span><span class="soon">React (next)</span>
+    </div>
+  </section>
+
+  <section id="contact" style="border:0;padding-bottom:0">
+    <div class="contact">
+      <h2>Need a website?</h2>
+      <p>Tell me about your business and I'll reply with a plan and a price.</p>
+      <div class="btns">
+        <!-- Replace 254794809726 with your WhatsApp number (country code, no + or spaces) -->
+        <a class="btn main" href="https://wa.me/254794809726">Message on WhatsApp</a>
+        <!-- Replace with your email -->
+        <a class="btn" href="mailto:kipkemoieutycus@gmail.com">Send an email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>© <span id="yr"></span> Eutycus Kipkemoi. Built by hand with HTML, CSS and JavaScript.</footer>
+</div>
+
+<script>
+const code=document.getElementById('code'), out=document.getElementById('out');
+let bg='#ffffff';
+function render(){
+  out.srcdoc='<body style="font-family:Arial;padding:6px 16px;background:'+bg+';color:#14213D">'+code.value+'</body>';
+}
+code.addEventListener('input',render);
+document.querySelectorAll('.swatches button').forEach(b=>b.addEventListener('click',()=>{bg=b.dataset.c;render();}));
+render();
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
